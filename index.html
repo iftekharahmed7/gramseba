@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-default-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GramSeba · Bangla voice triage for village health workers</title>
+  <meta name="description" content="GramSeba helps village health workers in Bangladesh decide who needs a doctor now: speak symptoms in Bangla, add vitals, get Refer now, Clinic visit or Home care, offline. Aethermind 2026 Round 1 static mockup.">
+  <meta name="theme-color" content="#0c5b68">
+  <meta property="og:title" content="GramSeba · Bangla voice triage for village health workers">
+  <meta property="og:description" content="Clickable static mockup for Aethermind 2026 (Category 2.2, SDG 3.8).">
+  <meta property="og:image" content="docs/screenshots/05-result-refer-now.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="site">
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/img/logo.svg" alt="" width="32" height="32">GramSeba</a>
+      <nav class="links" aria-label="Sections">
+        <a href="#problem">Problem</a>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screens</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#build">Tech plan</a>
+        <a href="#business">Business</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="app/index.html"><span data-icon="smartphone"></span>Try the mockup</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <div class="kicker">
+            <span class="pill pill-brand">Aethermind 2026 · Category 2.2 Medical &amp; Healthcare</span>
+            <span class="pill pill-gold">SDG 3.8</span>
+          </div>
+          <h1>Bangla voice triage for village health workers</h1>
+          <p class="bn" lang="bn">বাংলায় বলুন · ঝুঁকি বুঝুন · সময়মতো রেফার করুন</p>
+          <p class="lede">GramSeba helps community health workers and village drug sellers decide who needs a doctor now. They speak the patient's symptoms in Bangla, add vitals from any standard device, and get <b>Refer now</b>, <b>Clinic visit</b> or <b>Home care</b> with the reasons, even offline. Urgent cases reach a doctor in one tap, and patients get follow-up on any phone.</p>
+          <div class="ctas">
+            <a class="btn btn-primary" href="app/index.html"><span data-icon="smartphone"></span>Open the health worker app</a>
+            <a class="btn btn-ghost" href="dashboard/index.html"><span data-icon="monitor"></span>Open the doctor dashboard</a>
+          </div>
+          <p class="notice"><span data-icon="info"></span><span><b>Round 1 static mockup.</b> Every name and number is fictional and every flow is simulated with scripted data. There is no backend, database, API or AI code in this repository, as Aethermind rule 5.3 requires before 11 December, 12:00 PM.</span></p>
+        </div>
+        <div class="hero-shots" aria-hidden="true">
+          <img src="docs/screenshots/02-voice-bn.png" alt="" width="560" height="1143">
+          <img src="docs/screenshots/05-result-refer-now.png" alt="" width="560" height="1143">
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="problem">
+      <div class="wrap">
+        <p class="eyebrow">The problem</p>
+        <h2>Two in three Bangladeshis live in villages, and the first person they see has no help deciding who is in danger</h2>
+        <p class="intro">Doctors are scarce and stay in cities, so first contact falls to community clinic workers, NGO health workers and informal village doctors. Serious cases are spotted late, and simple ones cost families a trip, a fee and often an unneeded antibiotic.</p>
+        <div class="stats3">
+          <div class="statc"><b>68.3%</b><span>of Bangladeshis (about 116 million people) live in rural areas</span><a href="https://www.tbsnews.net/node/613834" target="_blank" rel="noopener">Census 2022, via TBS ↗</a></div>
+          <div class="statc"><b>30,311 / 88,909</b><span>doctors in government hospitals, against the number needed for the WHO minimum</span><a href="https://www.tbsnews.net/bangladesh/only-30311-doctors-serving-govt-hospitals-against-88909-needed-health-minister-1535716" target="_blank" rel="noopener">TBS, Sep 2026 ↗</a></div>
+          <div class="statc"><b>65%+</b><span>of people get first-line care mainly from about 185,000 informal village doctors</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6125986/" target="_blank" rel="noopener">Billah et al., J Glob Health 2018 ↗</a></div>
+          <div class="statc"><b>40% · 15%</b><span>of pneumonia and diarrhoea drugs given by village doctors matched guidelines in a rural study</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6125986/" target="_blank" rel="noopener">Billah et al., J Glob Health 2018 ↗</a></div>
+          <div class="statc"><b>68% vs 59%</b><span>unmet healthcare need in rural areas against cities; 79% of health spending is out of pocket</span><a href="https://thefinancialexpress.com.bd/national/unmet-healthcare-needs-persist-in-bangladesh-as-oop-spending-soars-to-79pc-bids-study" target="_blank" rel="noopener">BIDS study, Financial Express, May 2026 ↗</a></div>
+          <div class="statc"><b>35% vs 57%</b><span>of rural against urban mothers get the recommended 4+ antenatal visits</span><a href="https://www.dhsprogram.com/pubs/pdf/PR148/PR148.pdf" target="_blank" rel="noopener">BDHS 2022 ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt">
+      <div class="wrap">
+        <p class="eyebrow">Who uses it</p>
+        <h2>Built for the people who already see the patients</h2>
+        <p class="intro">GramSeba is a tool for the health worker, not a symptom checker for the patient. It adds the missing decision step to networks that already exist.</p>
+        <div class="who">
+          <div class="whoc"><span data-icon="hospital"></span><h3>Community clinic workers (CHCPs)</h3><p>Alone at one of 14,000+ community clinics, with a paper register and no doctor to ask.</p><p class="n">About 13,000 CHCPs, plus 37,000 government Health and Family Welfare Assistants</p></div>
+          <div class="whoc"><span data-icon="hand-heart"></span><h3>NGO health workers</h3><p>BRAC Shasthya Shebikas and similar workers who visit homes in every district.</p><p class="n">About 50,000 Shasthya Shebikas</p></div>
+          <div class="whoc"><span data-icon="pill"></span><h3>Village doctors and drug sellers</h3><p>Trusted and close by, but mostly trained by drug companies. GramSeba keeps them in the loop when they refer.</p><p class="n">About 185,000 village doctors</p></div>
+          <div class="whoc"><span data-icon="stethoscope"></span><h3>Upazila doctors</h3><p>Get red cases first, with a one-screen summary before the patient arrives.</p><p class="n">Sources: <a href="https://www.exemplars.health/topics/community-health-workers/bangladesh/what-did-bangladesh-do" target="_blank" rel="noopener">Exemplars in Global Health</a>, <a href="https://www.who.int/bangladesh/activities/strengthening-community-based-health-services" target="_blank" rel="noopener">WHO Bangladesh</a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Speak, check, measure, decide, refer: one case in under three minutes</h2>
+        <div class="steps5">
+          <a class="st" href="app/index.html#rahima/voice"><span class="num"></span><span data-icon="mic"></span><h3>Speak in Bangla</h3><p>The worker describes the patient in everyday Bangla. Symptoms become structured fields.</p><span class="try">Try it →</span></a>
+          <a class="st" href="app/index.html#rahima/danger"><span class="num"></span><span data-icon="list-checks"></span><h3>Check danger signs</h3><p>The right WHO protocol asks only the questions the voice note left open.</p><span class="try">Try it →</span></a>
+          <a class="st" href="app/index.html#rahima/vitals"><span class="num"></span><span data-icon="heart-pulse"></span><h3>Measure vitals</h3><p>BP, temperature, pulse, SpO₂ and breathing rate from any standard device.</p><span class="try">Try it →</span></a>
+          <a class="st" href="app/index.html#rahima/result"><span class="num"></span><span data-icon="clipboard-list"></span><h3>Get a decision</h3><p>Refer now, Clinic visit or Home care, with each reason and its guideline.</p><span class="try">Try it →</span></a>
+          <a class="st" href="app/index.html#rahima/teleconsult"><span class="num"></span><span data-icon="phone-call"></span><h3>Refer and follow up</h3><p>One tap sends the doctor a summary, by SMS if there is no data. The patient gets a Bangla SMS.</p><span class="try">Try it →</span></a>
+        </div>
+        <div class="levels">
+          <div class="lvc red"><b><span data-icon="octagon-alert"></span>Refer now</b><p>Rahima, 34, 30 weeks pregnant: severe headache, blurred vision, BP 164/112. Possible severe pre-eclampsia.</p><small>Demo case 1 · WHO pre-eclampsia and pregnancy danger-sign rules</small></div>
+          <div class="lvc amber"><b><span data-icon="triangle-alert"></span>Clinic visit</b><p>Karim, 58, farmer: months of headache, BP 168/102, no danger signs. Booked at the Upazila NCD corner.</p><small>Demo case 2 · WHO HEARTS blood-pressure protocol</small></div>
+          <div class="lvc green"><b><span data-icon="circle-check"></span>Home care</b><p>Shapla, 3: cough and cold, breathing 32/min, no danger signs. No antibiotic needed.</p><small>Demo case 3 · WHO IMCI child-illness rules</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="screens">
+      <div class="wrap">
+        <p class="eyebrow">The mockup</p>
+        <h2>Click through all three cases in Bangla or English</h2>
+        <p class="intro">The health worker app runs in any phone browser. On a laptop it opens in a phone frame next to a demo guide that explains each step and the evidence behind it.</p>
+        <div class="gallery">
+          <figure><a href="app/index.html#rahima/voice"><img src="docs/screenshots/02-voice.png" alt="Voice input screen with a Bangla transcript and extracted symptoms" width="560" height="1143" loading="lazy"></a><figcaption>Bangla voice note becomes symptoms</figcaption></figure>
+          <figure><a href="app/index.html#rahima/result"><img src="docs/screenshots/05-result-refer-now.png" alt="Refer now result with reasons and guideline sources" width="560" height="1143" loading="lazy"></a><figcaption>A red result, with the reasons</figcaption></figure>
+          <figure><a href="app/index.html#rahima/teleconsult"><img src="docs/screenshots/06-teleconsult.png" alt="Teleconsult status sent by SMS and accepted by the doctor" width="560" height="1143" loading="lazy"></a><figcaption>One-tap teleconsult, even over SMS</figcaption></figure>
+          <figure><a href="app/index.html#rahima/sms"><img src="docs/screenshots/07-patient-sms.png" alt="Bangla SMS on a button phone" width="560" height="1143" loading="lazy"></a><figcaption>Follow-up on a button phone</figcaption></figure>
+        </div>
+        <a class="wide-shot" href="dashboard/index.html" style="display:block"><img src="docs/screenshots/10-doctor-dashboard.png" alt="Doctor dashboard with the referral queue and the AI case summary" width="1600" height="1111" loading="lazy"></a>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow">Why it is different</p>
+        <h2>No product in Bangladesh combines Bangla voice, offline triage and doctor referral</h2>
+        <div class="tablewrap">
+          <table class="cmp">
+            <thead><tr><th>What a village health worker needs</th><th>16263 hotline</th><th>BRAC mPower / OpenSRP</th><th>CMED Health</th><th>Jeeon</th><th>Maya</th><th class="us">GramSeba (planned)</th></tr></thead>
+            <tbody>
+              <tr><td>Used by the health worker, not the patient</td><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">No</td><td class="us">Yes</td></tr>
+              <tr><td>Bangla voice input</td><td>Phone call</td><td class="n">No</td><td class="n">No</td><td class="n">No</td><td>Text chat</td><td class="us">Yes</td></tr>
+              <tr><td>Works offline</td><td>Needs a call</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">No</td><td class="n">No</td><td class="us">Yes</td></tr>
+              <tr><td>Risk level from symptoms and vitals</td><td class="n">No</td><td class="n">No</td><td>Screening only</td><td class="n">No</td><td>Basic Q&amp;A</td><td class="us">Yes, WHO rules plus a risk model</td></tr>
+              <tr><td>Structured case summary for a doctor</td><td class="n">No</td><td class="n">No</td><td class="y">Yes</td><td>Photos and notes</td><td class="n">No</td><td class="us">Yes</td></tr>
+              <tr><td>Follow-up on basic phones (SMS)</td><td>SMS prescription</td><td class="n">No</td><td class="n">Not stated</td><td class="n">No</td><td class="n">No</td><td class="us">Yes, SMS or voice call</td></tr>
+              <tr><td>No special hardware</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">No (IoT kits)</td><td class="y">Yes</td><td class="y">Yes</td><td class="us">Yes, any BP cuff</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="src-note">From public sources opened on 5 December 2026: <a href="https://en.prothomalo.com/bangladesh/gdmucoatn3" target="_blank" rel="noopener">16263 (Prothom Alo)</a>, <a href="https://developers.google.com/open-health-stack/stories/mpower" target="_blank" rel="noopener">mPower/OpenSRP (Google Open Health Stack)</a>, <a href="https://solve.mit.edu/solutions/86959" target="_blank" rel="noopener">CMED (MIT Solve)</a>, <a href="https://tds-images.thedailystar.net/backpage/striving-better-rural-healthcare-1464208" target="_blank" rel="noopener">Jeeon (The Daily Star)</a>, <a href="https://techcrunch.com/2021/02/08/bangladesh-based-maya-a-startup-focused-on-accessible-healthcare-raises-2-2-million-seed-round" target="_blank" rel="noopener">Maya (TechCrunch)</a>. "Not stated" means the sources do not say.</p>
+      </div>
+    </section>
+
+    <section class="block alt" id="evidence">
+      <div class="wrap">
+        <p class="eyebrow">Research behind the design</p>
+        <h2>Guideline-based digital triage has worked in large trials, and Bangla medical speech recognition is now good enough</h2>
+        <div class="papers">
+          <div class="paper"><span class="tag">Cluster RCT · Nature Medicine</span><h3>Digital algorithm cut antibiotic prescribing from 70.1% to 23.2%</h3><p>40 Tanzanian clinics, 28,243 children (DYNAMIC trial of ePOCT+). Clinical failure stayed level: 3.7% vs 3.8%.</p><p class="cite">Tan R, Kavishe G, Luwanda LB, et al. A digital health algorithm to guide antibiotic prescription in pediatric outpatient care. <a href="https://www.nature.com/articles/s41591-023-02633-9" target="_blank" rel="noopener">Nat Med 2024;30:76–85 ↗</a></p></div>
+          <div class="paper"><span class="tag">RCT · PLOS Medicine</span><h3>Electronic algorithm: fewer failures and fewer antibiotics</h3><p>3,192 febrile children in Tanzania. Clinical failure 2.3% vs 4.1%; antibiotics prescribed 11.5% vs 29.7%.</p><p class="cite">Keitel K, Kagoro F, Samaka J, et al. A novel electronic algorithm using host biomarker point-of-care tests for the management of febrile illnesses in Tanzanian children (e-POCT). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5653205/" target="_blank" rel="noopener">PLoS Med 2017;14(10):e1002411 ↗</a></p></div>
+          <div class="paper"><span class="tag">Cluster RCT · NEJM · includes Bangladesh</span><h3>Health-worker blood-pressure programme works in rural South Asia</h3><p>2,645 adults in 30 rural communities in Bangladesh, Pakistan and Sri Lanka. Home BP monitoring and referral by health workers lowered systolic BP 5.2 mmHg more than usual care over 2 years.</p><p class="cite">Jafar TH, et al. A community-based intervention for managing hypertension in rural South Asia (COBRA-BPS). <a href="https://pubmed.ncbi.nlm.nih.gov/32074419/" target="_blank" rel="noopener">N Engl J Med 2020;382:717–26 ↗</a></p></div>
+          <div class="paper"><span class="tag">Speech recognition · Bangladesh</span><h3>Bangla and Sylheti symptom speech: 9.05% word error</h3><p>Whisper-small fine-tuned on a 57.6-hour Bangla and Sylheti medical speech corpus; 20.2% word error on noisy audio. Our planned on-phone speech model starts here.</p><p class="cite">Kabir S, Nahar N, Saha S, Rashid M. Automatic speech recognition for biomedical data in Bengali language. <a href="https://arxiv.org/abs/2406.12931" target="_blank" rel="noopener">arXiv:2406.12931, 2024 ↗</a></p></div>
+          <div class="paper"><span class="tag">Bangladesh · J Glob Health</span><h3>Village doctors are the first contact, and they need guidance</h3><p>About 185,000 village doctors; 65%+ of people get first-line care mainly from them; 80% of those surveyed were trained by drug companies.</p><p class="cite">Billah SM, Hoque DME, Rahman M, et al. Feasibility of engaging "village doctors" in the Community-based IMCI: experience from rural Bangladesh. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6125986/" target="_blank" rel="noopener">J Glob Health 2018;8(2):020413 ↗</a></p></div>
+          <div class="paper"><span class="tag">Bangladesh · Nutrients</span><h3>Health workers can use tablet apps, but power and internet fail</h3><p>CHWs in a rural Bangladesh trial found the app easy to use; charging during power cuts and unstable internet were the main barriers. That is why GramSeba is offline first.</p><p class="cite">Ferdous TE, Jaman MJ, Siddique AB, et al. Feasibility of employing mHealth in delivering preventive nutrition interventions. <a href="https://pubmed.ncbi.nlm.nih.gov/39458424/" target="_blank" rel="noopener">Nutrients 2024;16(20):3429 ↗</a></p></div>
+          <div class="paper"><span class="tag">Bangladesh · PLOS Global Public Health</span><h3>Posted doctors are often absent from rural facilities</h3><p>Ministry estimates put average doctor absence at 58.7%; 26% of 308 surveyed doctors did not complete their rural posting without a break.</p><p class="cite">Islam MR, Angell B, Naher N, et al. Who is absent and why? Factors affecting doctor absenteeism in Bangladesh. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10994372/" target="_blank" rel="noopener">PLOS Glob Public Health 2024;4(4):e0003040 ↗</a></p></div>
+          <div class="paper"><span class="tag">Clinical rules used in the build</span><h3>WHO guidelines behind every result</h3><p>Child illness: WHO IMCI chart booklet (2014). Pregnancy: WHO pre-eclampsia and eclampsia recommendations (2011) and danger signs from WHO PCPNC (2015). Blood pressure: WHO HEARTS technical package. A clinician will review every rule before any pilot.</p><p class="cite">Full reference list (33 sources) in the pitch deck and in <a href="https://github.com/" id="repoResearch">docs/research.md</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="build">
+      <div class="wrap">
+        <p class="eyebrow">Technical plan for the build phase (11 to 20 December)</p>
+        <h2>Our own Bangla speech, symptom and triage pipeline on any Android phone, with a doctor in the loop</h2>
+        <p class="intro">Nothing below is implemented in this repository yet. This is the plan the team will build and commit during the official build window.</p>
+        <div class="arch">
+          <div class="col">
+            <h3>Health worker's phone (offline)</h3>
+            <div class="box"><b>Bangla voice + vitals</b><span>Installable web app (PWA), any Android phone</span></div>
+            <div class="box hl"><b>Speech to text (AI)</b><span>Whisper fine-tuned on Bangla medical speech, compact on-phone model</span></div>
+            <div class="box hl"><b>Symptom extraction (AI)</b><span>Bangla symptom lexicon, synonyms and negation to coded fields</span></div>
+            <div class="box hl"><b>Triage engine</b><span>WHO IMCI, pregnancy danger-sign and HEARTS rules, plus a risk model that can raise a level but never lower a danger sign</span></div>
+          </div>
+          <div class="arrow"><span data-icon="arrow-right"></span>sync when online, SMS when not</div>
+          <div class="col">
+            <h3>Server</h3>
+            <div class="box"><b>Case store and audit log</b><span>FastAPI + PostgreSQL</span></div>
+            <div class="box hl"><b>AI case summary</b><span>One screen, Bangla and English</span></div>
+            <div class="box"><b>SMS and voice gateway</b><span>Case packets from offline phones; patient reminders</span></div>
+          </div>
+          <div class="arrow"><span data-icon="arrow-right"></span>red cases first</div>
+          <div class="col">
+            <h3>People and systems</h3>
+            <div class="box"><b>Doctor dashboard</b><span>Accept, call back, send advice</span></div>
+            <div class="box"><b>Patient's basic phone</b><span>Bangla SMS or automated voice call</span></div>
+            <div class="box"><b>Upazila dashboard</b><span>SDG 3.8 indicators; FHIR / DHIS2 export</span></div>
+          </div>
+        </div>
+        <div class="tablewrap" style="margin-top:28px">
+          <table class="plan">
+            <thead><tr><th>Part</th><th>In this Round 1 mockup</th><th>Built from 11 December</th></tr></thead>
+            <tbody>
+              <tr><td>Bangla voice input</td><td>Scripted transcript, microphone never used</td><td>On-phone speech recognition</td></tr>
+              <tr><td>Symptom extraction</td><td>Pre-written symptom chips</td><td>Bangla symptom extraction with negation</td></tr>
+              <tr><td>Triage result</td><td>Fixed result for each demo case</td><td>Rules engine plus risk model, tested on clinician-written cases</td></tr>
+              <tr><td>Offline and sync</td><td>Simulated status bar</td><td>Encrypted local store and sync queue</td></tr>
+              <tr><td>Teleconsult over SMS</td><td>Animated status steps</td><td>SMS gateway and compressed case packet</td></tr>
+              <tr><td>Doctor and Upazila dashboards</td><td>Static sample data</td><td>Live referral queue, replies and indicators</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="business">
+      <div class="wrap">
+        <p class="eyebrow">Business model and impact</p>
+        <h2>Health programmes pay per active worker; patients pay nothing</h2>
+        <div class="biz">
+          <div class="bizc"><h3><span data-icon="building-2"></span>Programme licence</h3><p>NGOs, Upazila and district health offices, and clinic chains pay a monthly licence per active health worker: about BDT 300, or roughly 1 taka per triage.</p></div>
+          <div class="bizc"><h3><span data-icon="pill"></span>Drug-shop tier</h3><p>Village doctors and drug sellers pay a lower monthly fee for guideline advice and a referral path that keeps them in the loop.</p></div>
+          <div class="bizc"><h3><span data-icon="phone-call"></span>Teleconsult commission</h3><p>A small commission on paid private consults booked through GramSeba. Referrals to public doctors stay free.</p></div>
+        </div>
+        <p class="src-note">Prices are planning assumptions to test in a pilot; the pitch deck has the unit economics.</p>
+        <div class="sdg">
+          <div class="badge"><b>3.8</b><span>Universal health coverage</span></div>
+          <div>
+            <p class="intro" style="margin-bottom:12px">GramSeba improves access to quality essential services at the first point of contact, and every case updates indicators the Upazila health office can track:</p>
+            <ul>
+              <li>Patients triaged by GramSeba workers</li>
+              <li>Red cases seen by a doctor within 24 hours (also SDG 3.1, maternal health)</li>
+              <li>Follow-ups completed after an SMS or voice-call reminder</li>
+              <li>Green cases leaving partner drug shops with an antibiotic (SDG 3.d, antimicrobial resistance)</li>
+            </ul>
+            <p style="margin-top:14px"><a class="btn btn-ghost btn-sm" href="dashboard/index.html#overview"><span data-icon="chart-column"></span>See the Upazila dashboard mockup</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <b>GramSeba</b> · Team GramSeba · Aethermind 2026, BRAC University Computer Club<br>
+        Code: <a href="https://github.com/" id="repoLink">GitHub repository</a> · License: MIT · Fonts: Noto Sans Bengali (SIL OFL) · Icons: Lucide (ISC)
+      </div>
+      <div>
+        AI use: research, copy and mockup code drafted with help from Claude (Anthropic). Full list in the README.<br>
+        All people, places and numbers in the demo are fictional composites.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
