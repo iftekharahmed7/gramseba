@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bn" data-default-lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GramSeba · Health worker app (static mockup)</title>
+  <meta name="description" content="Clickable static mockup of GramSeba, a Bangla voice-first triage assistant for village health workers. All data is fictional and every flow is simulated.">
+  <meta name="theme-color" content="#0c5b68">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body class="app-page">
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="GramSeba overview">
+      <img src="../assets/img/logo.svg" alt="" width="30" height="30">
+      <span><b>GramSeba</b> <small data-i18n="topWorker"></small></span>
+    </a>
+    <nav class="topnav" aria-label="Mockup pages">
+      <a href="../index.html" data-i18n="navOverview"></a>
+      <a href="../dashboard/index.html" data-i18n="navDoctor"></a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-lang="bn" aria-pressed="true">বাংলা</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <div class="stage">
+    <aside class="guide" aria-label="Demo guide">
+      <div class="guide-head">
+        <span class="pill pill-gold"><span data-icon="play"></span><span data-i18n="guideLabel"></span></span>
+        <h1 data-i18n="guideTitle"></h1>
+      </div>
+      <div class="case-switch" role="tablist" aria-label="Demo case" id="caseSwitch"></div>
+      <ol class="steps" id="steps"></ol>
+      <div class="guide-card" id="guideCard" aria-live="polite"></div>
+      <p class="guide-note"><span data-icon="info"></span><span data-i18n="guideNote"></span></p>
+    </aside>
+
+    <div class="device-wrap">
+      <div class="phone" id="phone">
+        <div class="statusbar" aria-hidden="true">
+          <span id="clock"></span>
+          <span class="sb-icons"><span data-icon="signal"></span><span data-icon="wifi-off"></span><span class="battery"><i></i></span></span>
+        </div>
+        <main class="screen-host" id="screen" aria-live="polite"></main>
+      </div>
+      <p class="device-caption" data-i18n="deviceCaption"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://iftekharahmed7.github.io/gramseba/"><b>Live mockup</b></a> ·
-  <a href="https://iftekharahmed7.github.io/gramseba/app/">Health worker app</a> ·
-  <a href="https://iftekharahmed7.github.io/gramseba/dashboard/?case=rahima">Doctor dashboard</a> ·
-  <a href="https://iftekharahmed7.github.io/gramseba/dashboard/#overview">Upazila overview</a> ·
+  <a href="https://cerulean-praline-403a34.netlify.app/"><b>Live mockup</b></a> ·
+  <a href="https://cerulean-praline-403a34.netlify.app/app/">Health worker app</a> ·
+  <a href="https://cerulean-praline-403a34.netlify.app/dashboard/?case=rahima">Doctor dashboard</a> ·
+  <a href="https://cerulean-praline-403a34.netlify.app/dashboard/#overview">Upazila overview</a> ·
   <a href="docs/research.md">Research and references</a>
 </p>
 
@@ -61,11 +61,11 @@ The health worker app runs in any phone browser. On a laptop it opens in a phone
 
 | Demo case | What the worker records | Result | Guideline | Open |
 |---|---|---|---|---|
-| **Rahima Begum**, 34, 30 weeks pregnant | Severe headache and blurred vision, swollen hands and face, upper abdominal pain, BP 164/112 (repeat 162/110) | **Refer now** (red): possible severe pre-eclampsia. One-tap teleconsult to the Upazila doctor | WHO pre-eclampsia recommendations 2011, WHO PCPNC 2015 | [Start](<https://iftekharahmed7.github.io/gramseba/app/#rahima/home>) |
-| **Karim Mia**, 58, farmer, smokes bidi | Months of headache and dizziness, BP 168/102 (repeat 166/100), no danger signs | **Clinic visit** (yellow): stage 2 high blood pressure. Booked at the Upazila NCD corner within 7 days | WHO HEARTS, WHO PEN | [Start](<https://iftekharahmed7.github.io/gramseba/app/#karim/home>) |
-| **Shapla**, 3 | Cough and cold for 2 days, temperature 37.9 °C, breathing 32/min (below the cut-off of 40), malaria test negative | **Home care** (green): no signs of pneumonia, **no antibiotic** | WHO IMCI 2014 | [Start](<https://iftekharahmed7.github.io/gramseba/app/#shapla/home>) |
+| **Rahima Begum**, 34, 30 weeks pregnant | Severe headache and blurred vision, swollen hands and face, upper abdominal pain, BP 164/112 (repeat 162/110) | **Refer now** (red): possible severe pre-eclampsia. One-tap teleconsult to the Upazila doctor | WHO pre-eclampsia recommendations 2011, WHO PCPNC 2015 | [Start](<https://cerulean-praline-403a34.netlify.app/app/#rahima/home>) |
+| **Karim Mia**, 58, farmer, smokes bidi | Months of headache and dizziness, BP 168/102 (repeat 166/100), no danger signs | **Clinic visit** (yellow): stage 2 high blood pressure. Booked at the Upazila NCD corner within 7 days | WHO HEARTS, WHO PEN | [Start](<https://cerulean-praline-403a34.netlify.app/app/#karim/home>) |
+| **Shapla**, 3 | Cough and cold for 2 days, temperature 37.9 °C, breathing 32/min (below the cut-off of 40), malaria test negative | **Home care** (green): no signs of pneumonia, **no antibiotic** | WHO IMCI 2014 | [Start](<https://cerulean-praline-403a34.netlify.app/app/#shapla/home>) |
 
-Direct links to each step of the red case: [voice note](<https://iftekharahmed7.github.io/gramseba/app/#rahima/voice>) · [danger signs](<https://iftekharahmed7.github.io/gramseba/app/#rahima/danger>) · [vitals](<https://iftekharahmed7.github.io/gramseba/app/#rahima/vitals>) · [result](<https://iftekharahmed7.github.io/gramseba/app/#rahima/result>) · [teleconsult](<https://iftekharahmed7.github.io/gramseba/app/#rahima/teleconsult>) · [patient SMS](<https://iftekharahmed7.github.io/gramseba/app/#rahima/sms>) · [doctor's view](<https://iftekharahmed7.github.io/gramseba/dashboard/?case=rahima>)
+Direct links to each step of the red case: [voice note](<https://cerulean-praline-403a34.netlify.app/app/#rahima/voice>) · [danger signs](<https://cerulean-praline-403a34.netlify.app/app/#rahima/danger>) · [vitals](<https://cerulean-praline-403a34.netlify.app/app/#rahima/vitals>) · [result](<https://cerulean-praline-403a34.netlify.app/app/#rahima/result>) · [teleconsult](<https://cerulean-praline-403a34.netlify.app/app/#rahima/teleconsult>) · [patient SMS](<https://cerulean-praline-403a34.netlify.app/app/#rahima/sms>) · [doctor's view](<https://cerulean-praline-403a34.netlify.app/dashboard/?case=rahima>)
 
 A 3-minute click path for the demo video is in [docs/demo-script.md](docs/demo-script.md).
 
@@ -213,7 +213,7 @@ As Aethermind rule 7.2 asks, this is every AI tool, outside service and open-sou
 | [Lucide](https://lucide.dev) | Open-source icons, ISC licence | Interface icons, bundled as SVG paths in `assets/js/icons.js` | Yes |
 | [Playwright](https://playwright.dev) with Google Chrome | Open-source browser automation, Apache 2.0 | Taking the screenshots and checking every page for console errors | No, development only |
 | [Pillow](https://python-pillow.org) | Open-source imaging library | Resizing the screenshots | No, development only |
-| [GitHub Pages](https://pages.github.com) | Hosting | Serving this static site | Hosting only |
+| [Netlify](https://www.netlify.com) | Hosting | Serving this static site (Netlify Drop) | Hosting only |
 
 **Images and video:** there are no AI-generated photos, illustrations or video in this repository. The screenshots are captures of this mockup. The logo and favicon are simple SVG shapes that we wrote as code with help from Claude.
 

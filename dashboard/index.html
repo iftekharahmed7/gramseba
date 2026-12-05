@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-default-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GramSeba · Doctor and Upazila dashboard (static mockup)</title>
+  <meta name="description" content="Static mockup of the GramSeba doctor dashboard: referral queue, AI case summary and Upazila SDG 3.8 indicators. All data is fictional.">
+  <meta name="theme-color" content="#0c5b68">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="dash.css">
+</head>
+<body class="dash-page">
+  <aside class="side">
+    <a class="side-brand" href="../index.html" aria-label="GramSeba overview">
+      <img src="../assets/img/logo.svg" alt="" width="34" height="34">
+      <span><b>GramSeba</b><small data-i18n="forDoctors"></small></span>
+    </a>
+    <nav class="side-nav" aria-label="Dashboard sections">
+      <button class="on" data-tab="queue"><span data-icon="clipboard-list"></span><span data-i18n="tabQueue"></span><span class="badge" id="badge">5</span></button>
+      <button data-tab="overview"><span data-icon="chart-column"></span><span data-i18n="tabOverview"></span></button>
+      <button data-act="nim"><span data-icon="phone-call"></span><span data-i18n="tabCalls"></span></button>
+      <button data-act="nim"><span data-icon="users"></span><span data-i18n="tabPatients"></span></button>
+      <button data-act="nim"><span data-icon="settings"></span><span data-i18n="tabSettings"></span></button>
+    </nav>
+    <div class="side-foot">
+      <div class="me"><span class="avatar">NJ</span><span><b id="docName"></b><small id="docPlace"></small></span></div>
+      <a class="side-link" href="../app/index.html"><span data-icon="smartphone"></span><span data-i18n="openWorker"></span></a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="mhead">
+      <div>
+        <h1 id="pageTitle"></h1>
+        <p class="when"><span class="online-dot"></span><span data-i18n="nowLine"></span></p>
+      </div>
+      <div class="mhead-right">
+        <span class="pill pill-gold"><span data-icon="info"></span><span data-i18n="mockPill"></span></span>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="bn" aria-pressed="false">বাংলা</button>
+          <button type="button" data-lang="en" aria-pressed="true">English</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="view" id="view-queue">
+      <div class="queue-wrap">
+        <div class="queue">
+          <div class="q-head"><span data-i18n="incoming"></span><span class="muted" data-i18n="sortedBy"></span></div>
+          <div id="queue"></div>
+        </div>
+        <div class="detail" id="detail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-overview" hidden></section>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="dash.js"></script>
+</body>
+</html>
